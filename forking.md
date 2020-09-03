@@ -19,5 +19,5 @@ Like `nfassets`, `advertisement`, ... (See [[antifeatures]]).
     * Changes maded (if it is non trivial)
 4. Create a javascript file that build the static site in `fosspwa/build.mjs`
 5. Configure CI to build and publish on every commit.
-  * In case of github repository, to github pages.
-  * In case of other places, to netlify.
+    * In case of github repository, to github pages.
+    * In case of other places, to netlify.
