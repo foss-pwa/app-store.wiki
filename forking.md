@@ -15,8 +15,8 @@ Like `nfassets`, `advertisement`, ... (See [[antifeatures]]).
 1. Fork the source code.
 2. Create folder `fosspwa`.
 3. Create file `fosspwa/README.md` and write in it:
-  * Reason of forking
-  * Changes maded (if it is non trivial)
+    * Reason of forking
+    * Changes maded (if it is non trivial)
 4. Create a javascript file that build the static site in `fosspwa/build.mjs`
 5. Configure CI to build and publish on every commit.
   * In case of github repository, to github pages.
