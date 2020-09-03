@@ -13,11 +13,11 @@ Like `nfassets`, `advertisement`, ... (See [[antifeatures]]).
 ## How fork an app?
 
 1. Fork the source code.
-1. Create folder `fosspwa`.
-1. Create file `fosspwa/README.md` and write in it:
+2. Create folder `fosspwa`.
+3. Create file `fosspwa/README.md` and write in it:
   * Reason of forking
   * Changes maded (if it is non trivial)
-1. Create a javascript file that build the static site in `fosspwa/build.mjs`
-1. Configure CI to build and publish on every commit.
+4. Create a javascript file that build the static site in `fosspwa/build.mjs`
+5. Configure CI to build and publish on every commit.
   * In case of github repository, to github pages.
   * In case of other places, to netlify.
